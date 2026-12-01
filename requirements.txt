@@ -1,0 +1,11 @@
+# Training / notebook environment
+# (the web app has its own list in app/backend/requirements.txt)
+tensorflow>=2.16
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+pillow
+jupyter
+ipykernel
